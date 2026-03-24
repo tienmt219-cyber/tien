@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VietOrder Japan - Đặt Hàng Quảng Châu Ship Nhật Bản</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <span><i class="fas fa-shipping-fast"></i> Ship hàng Quảng Châu → Nhật Bản 7-15 ngày</span>
+                    <span><i class="fas fa-yen-sign"></i> Thanh toán JPY / VND / CNY</span>
+                </div>
+                <div class="top-bar-right">
+                    <a href="pages/tracking.html"><i class="fas fa-search"></i> Tra cứu đơn hàng</a>
+                    <a href="pages/guide.html"><i class="fas fa-book"></i> Hướng dẫn</a>
+                    <a href="pages/contact.html"><i class="fas fa-headset"></i> Hỗ trợ</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🛍️</span>
+                    <div class="logo-text">
+                        <h1>VietOrder Japan</h1>
+                        <span class="logo-tagline">Order hàng Quảng Châu - Ship Nhật Bản</span>
+                    </div>
+                </a>
+                <nav class="nav-menu" id="navMenu">
+                    <a href="index.html" class="active">Trang chủ</a>
+                    <a href="pages/products.html">Sản phẩm</a>
+                    <a href="pages/order.html">Đặt hàng</a>
+                    <a href="pages/tracking.html">Tra cứu đơn</a>
+                    <a href="pages/guide.html">Hướng dẫn</a>
+                    <a href="pages/contact.html">Liên hệ</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="pages/tracking.html" class="btn-header" title="Tra cứu đơn hàng">
+                        <i class="fas fa-box"></i>
+                        <span>Đơn hàng</span>
+                    </a>
+                    <a href="pages/order.html" class="btn-order-now">
+                        <i class="fas fa-cart-plus"></i> Đặt hàng
+                    </a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">🔥 Đợt Order Tháng 3/2026</div>
+                        <h2>Đặt Hàng Quảng Châu<br>Ship Về Nhật Bản</h2>
+                        <p>Đặt hàng order từ Quảng Châu, Trung Quốc với giá gốc. Giao hàng tận tay tại Nhật Bản trong 7-15 ngày.</p>
+                        <div class="hero-buttons">
+                            <a href="pages/products.html" class="btn btn-primary btn-lg">Xem sản phẩm <i class="fas fa-arrow-right"></i></a>
+                            <a href="pages/guide.html" class="btn btn-outline btn-lg">Cách đặt hàng</a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <strong>2,500+</strong>
+                                <span>Đơn hoàn thành</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>500+</strong>
+                                <span>Khách hàng</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>7-15</strong>
+                                <span>Ngày giao hàng</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Batch Banner -->
+    <section class="order-batch">
+        <div class="container">
+            <div class="batch-card">
+                <div class="batch-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <div class="batch-info">
+                    <h3>📦 Đợt Order #25 - Tháng 3/2026</h3>
+                    <p>Chốt đơn: <strong>30/03/2026</strong> | Dự kiến giao hàng: <strong>15/04 - 20/04/2026</strong></p>
+                </div>
+                <div class="batch-countdown" id="batchCountdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countDays">00</span>
+                        <span class="countdown-label">Ngày</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countHours">00</span>
+                        <span class="countdown-label">Giờ</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countMinutes">00</span>
+                        <span class="countdown-label">Phút</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countSeconds">00</span>
+                        <span class="countdown-label">Giây</span>
+                    </div>
+                </div>
+                <a href="pages/order.html" class="btn btn-primary">Đặt hàng ngay</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quy Trình Đặt Hàng</h2>
+                <p>4 bước đơn giản để nhận hàng từ Quảng Châu tại Nhật Bản</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fas fa-search"></i></div>
+                    <h3>Chọn sản phẩm</h3>
+                    <p>Chọn sản phẩm từ catalog hoặc gửi link Taobao/1688/Pinduoduo</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fas fa-file-invoice"></i></div>
+                    <h3>Đặt cọc 50%</h3>
+                    <p>Xác nhận đơn và đặt cọc 50% giá trị đơn hàng</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fas fa-plane"></i></div>
+                    <h3>Chờ hàng về</h3>
+                    <p>Hàng được mua và vận chuyển từ Quảng Châu về Nhật (7-15 ngày)</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Nhận hàng & thanh toán</h3>
+                    <p>Thanh toán phần còn lại và nhận hàng tại địa chỉ ở Nhật</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Danh Mục Sản Phẩm</h2>
+                <p>Đa dạng mặt hàng order từ Quảng Châu</p>
+            </div>
+            <div class="categories-grid">
+                <a href="pages/products.html?cat=fashion" class="category-card" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Thời trang</h3>
+                    <span>Quần áo, giày dép, phụ kiện</span>
+                </a>
+                <a href="pages/products.html?cat=cosmetics" class="category-card" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                    <i class="fas fa-spa"></i>
+                    <h3>Mỹ phẩm</h3>
+                    <span>Skincare, makeup, chăm sóc tóc</span>
+                </a>
+                <a href="pages/products.html?cat=electronics" class="category-card" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Điện tử</h3>
+                    <span>Phụ kiện điện thoại, đồ công nghệ</span>
+                </a>
+                <a href="pages/products.html?cat=home" class="category-card" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                    <i class="fas fa-home"></i>
+                    <h3>Gia dụng</h3>
+                    <span>Đồ gia dụng, trang trí nhà</span>
+                </a>
+                <a href="pages/products.html?cat=baby" class="category-card" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                    <i class="fas fa-baby"></i>
+                    <h3>Mẹ & Bé</h3>
+                    <span>Quần áo trẻ em, đồ chơi</span>
+                </a>
+                <a href="pages/products.html?cat=bags" class="category-card" style="background: linear-gradient(135deg, #fccb90, #d57eeb);">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h3>Túi xách</h3>
+                    <span>Túi xách, balo, ví</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sản Phẩm Được Order Nhiều</h2>
+                <p>Những mặt hàng được khách order nhiều nhất</p>
+                <a href="pages/products.html" class="btn btn-outline">Xem tất cả <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tại Sao Chọn VietOrder Japan?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Giá gốc Quảng Châu</h3>
+                    <p>Order trực tiếp từ nhà máy, xưởng sản xuất tại Quảng Châu - không qua trung gian.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Kiểm hàng trước ship</h3>
+                    <p>Hàng được kiểm tra chất lượng, chụp ảnh xác nhận trước khi gửi về Nhật.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Ship nhanh 7-15 ngày</h3>
+                    <p>Vận chuyển đường biển và đường hàng không, giao hàng toàn Nhật Bản.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Hỗ trợ tiếng Việt</h3>
+                    <p>Đội ngũ hỗ trợ người Việt tại Nhật, tư vấn qua Zalo/LINE 24/7.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>Đổi trả linh hoạt</h3>
+                    <p>Hỗ trợ đổi trả nếu hàng lỗi, sai mẫu, sai size theo chính sách.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-money-bill-wave"></i></div>
+                    <h3>Thanh toán đa dạng</h3>
+                    <p>Chuyển khoản ngân hàng JP, PayPay, chuyển khoản VN, tiền mặt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Khách Hàng Nói Gì?</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Order quần áo mùa đông rất nhanh, chất lượng tốt, giá rẻ hơn mua ở Nhật nhiều lắm!"</p>
+                    <div class="testimonial-author">
+                        <strong>Chị Hương</strong>
+                        <span>Tokyo, Japan</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Mình đã order 5 đợt rồi, lần nào cũng hài lòng. Anh chị hỗ trợ rất nhiệt tình."</p>
+                    <div class="testimonial-author">
+                        <strong>Anh Tuấn</strong>
+                        <span>Osaka, Japan</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Đồ cho bé rất đẹp và rẻ, kiểm hàng kỹ trước khi ship. Sẽ ủng hộ dài dài!"</p>
+                    <div class="testimonial-author">
+                        <strong>Chị Linh</strong>
+                        <span>Nagoya, Japan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Sẵn sàng đặt hàng?</h2>
+                <p>Đợt order tháng 3 đang mở. Đặt hàng ngay để nhận hàng sớm nhất!</p>
+                <div class="cta-buttons">
+                    <a href="pages/order.html" class="btn btn-primary btn-lg">Đặt hàng ngay <i class="fas fa-arrow-right"></i></a>
+                    <a href="https://line.me/" class="btn btn-outline btn-lg" target="_blank"><i class="fab fa-line"></i> Chat LINE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🛍️</span>
+                        <h3>VietOrder Japan</h3>
+                    </div>
+                    <p>Dịch vụ order hàng Quảng Châu, Trung Quốc ship về Nhật Bản dành cho cộng đồng người Việt.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-line"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên kết</h4>
+                    <ul>
+                        <li><a href="pages/products.html">Sản phẩm</a></li>
+                        <li><a href="pages/order.html">Đặt hàng</a></li>
+                        <li><a href="pages/tracking.html">Tra cứu đơn</a></li>
+                        <li><a href="pages/guide.html">Hướng dẫn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Chính sách</h4>
+                    <ul>
+                        <li><a href="#">Chính sách đặt cọc</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách vận chuyển</a></li>
+                        <li><a href="#">Bảo mật thông tin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên hệ</h4>
+                    <ul class="contact-info">
+                        <li><i class="fab fa-line"></i> LINE: @vietorderjp</li>
+                        <li><i class="fas fa-comment"></i> Zalo: 0xx-xxxx-xxxx</li>
+                        <li><i class="fas fa-envelope"></i> info@vietorderjapan.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Tokyo, Japan</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VietOrder Japan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://line.me/" class="float-btn line-btn" target="_blank" title="Chat LINE">
+            <i class="fab fa-line"></i>
+        </a>
+        <a href="#" class="float-btn zalo-btn" title="Chat Zalo">
+            <span style="font-weight:700;font-size:12px;">Zalo</span>
+        </a>
+        <a href="#" class="float-btn top-btn" id="backToTop" title="Lên đầu trang">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
